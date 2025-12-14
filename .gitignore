@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+env/
+
+# API Keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+~$*
